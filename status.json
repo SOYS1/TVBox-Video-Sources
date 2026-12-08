@@ -1,9 +1,9 @@
 {
-  "checked": "2026-12-07T14:56:47Z",
+  "checked": "2026-12-08T15:19:52Z",
   "sources": {
     "https://700sjro44343.vicp.fun/240731/one/": {
       "ok": false,
-      "reason": "连接超时"
+      "reason": "连接失败"
     },
     "https://9280.kstore.vip/aiwex.json": {
       "http": 206,
