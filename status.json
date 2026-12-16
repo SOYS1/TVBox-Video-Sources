@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-16T00:09:25Z",
+  "checked": "2026-12-16T15:13:43Z",
   "sources": {
     "https://700sjro44343.vicp.fun/240731/one/": {
       "http": 206,
@@ -10,8 +10,9 @@
       "ok": true
     },
     "https://ghproxy.net/raw.githubusercontent.com/Guovin/TV/gd/output/result.m3u": {
-      "http": 206,
-      "ok": true
+      "http": 500,
+      "ok": false,
+      "reason": "HTTP 500"
     },
     "https://iptv.445569.xyz/live.m3u": {
       "http": 200,
