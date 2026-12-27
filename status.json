@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-20T09:59:24Z",
+  "checked": "2026-12-27T11:01:35Z",
   "sources": {
     "https://700sjro44343.vicp.fun/240731/one/": {
       "http": 206,
@@ -22,8 +22,9 @@
       "ok": true
     },
     "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u": {
-      "http": 206,
-      "ok": true
+      "http": 503,
+      "ok": null,
+      "reason": "HTTP 503"
     }
   }
 }
